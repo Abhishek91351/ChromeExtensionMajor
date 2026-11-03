@@ -1,16 +1,94 @@
-# React + Vite
+AI Resume Analyzer – Chrome Extension
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An AI-powered Chrome Extension that analyzes resumes against job descriptions to help candidates understand their suitability for a role. It identifies matching skills, missing keywords, and provides AI-generated suggestions to improve resume relevance.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Upload resumes in Base64 format.
 
-## React Compiler
+Enter job descriptions for analysis.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+AI-powered resume and job description matching.
 
-## Expanding the ESLint configuration
+Identify matching skills and missing keywords.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Generate suggestions to improve resume quality.
+
+Simple and user-friendly Chrome Extension interface.
+
+🛠️ Tech Stack
+
+Frontend: JavaScript, React
+
+Backend: Node.js, Express.js
+
+AI Integration: Groq API
+
+AI Model: Llama 3.3 70B Versatile
+
+Platform: Chrome Extension APIs
+
+⚙️ How It Works
+
+Upload your resume through the Chrome Extension.
+
+Enter or paste the job description.
+
+The extension sends the resume and job description to the backend.
+
+The Groq AI model analyzes the content.
+
+Receive resume matching insights, missing keywords, and improvement suggestions.
+
+📂 Project Structure
+
+AI-Resume-Analyzer/
+├── backend/
+│   ├── server.js
+│   └── routes/
+├── extension/
+│   ├── manifest.json
+│   ├── popup.html
+│   ├── popup.js
+│   └── assets/
+└── README.md
+
+Note: Adjust the folder structure to match your actual repository.
+
+🔧 Installation
+
+Clone the repository:
+
+git clone https://github.com/Abhishek91351/ChromeExtensionMajor.git
+
+Navigate to the project directory.
+
+Install backend dependencies:
+
+cd backend
+npm install
+
+Configure your Groq API key in the environment variables:
+
+GROQ_API_KEY=your_api_key
+
+Start the backend server:
+
+npm start
+
+Open Chrome and navigate to:
+
+chrome://extensions/
+
+Enable Developer Mode, click Load unpacked, and select the extension folder.
+
+🎯 Project Objective
+
+To simplify the resume evaluation process by leveraging AI to help job seekers identify skill gaps, optimize their resumes, and improve their chances of matching job requirements.
+
+👨‍💻 Developer
+
+Abhishek Yadav
+
+GitHub: Abhishek91351
+
